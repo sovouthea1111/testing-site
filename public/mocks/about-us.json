@@ -1,0 +1,85 @@
+{
+  "data": [
+    {
+      "id": 12,
+      "title": "Who are We?",
+      "image": "9e92c86a-6627-4ed0-bc05-3c1282f3aef7_1200w.jpg",
+      "alt": "acm logo",
+      "description": "<undefined><span class=\"ql-font-serif\">ACM Limited is an accredited certification body that brings together many different assessment and certification skills which enables it to deliver a professional accredited ISO certification service. ACM are accredited by UKAS (United Kingdom Accreditation Service) to carry out assessments for Food Safety, Environmental and Quality Management Systems and have achieved an enviable reputation in all sectors for offering an effective, efficient and value adding assessment service. ACM Indochina Groups - Countries representative for Indochina region for Cambodia, Laos and Vietnam, which is providing Certification, Inspection, and Verification Services.s</span></undefined>",
+      "urlSection": "who-are-we"
+    },
+    {
+      "id": 13,
+      "title": "Quality",
+      "image": "ecdec7df-22b4-4aa7-8cd6-c17cc1043784_1200w.jpg",
+      "alt": null,
+      "description": "<p>Registration and certification to ISO 9001 is not only a large marketing benefit; it can also help improve the efficiency and effectiveness of an organisations management system therefore delivering tangible benefits to improve profitability and business sustainability. Like all ISO standards, ISO 9001 is based upon a system of continual improvement called PDCA (Plan, Do, Check, Act).</p>",
+      "urlSection": "quality"
+    },
+    {
+      "id": 14,
+      "title": "Environmental Energy",
+      "image": "e893c171-3def-43cb-93c4-70ebefb221c5_1200w.jpg",
+      "alt": null,
+      "description": "<p>Establishing, monitoring and measuring your organisation’s significant energy used and environmental aspects and impacts can help to reduce wastages from energy and natural resources aspect, optimize your resources and make your organisation more attractive to potential clients and energy efficient and environmental friendly.</p><p>Other benefits of registration and certification to ISO 50001 , ISO 14001 included reductions in waste, energy, CO2 emissions and tangible benefits towards improving the environment in which we live and work. Based on PDCA (Plan, Do, Check, Act), continual improvement and environmental sustainability are keyelements with the standard.</p>",
+      "urlSection": "environmental-energy"
+    },
+    {
+      "id": 15,
+      "title": "Food Safety Management System",
+      "image": "8199be53-54d0-4207-8a07-895e6b73c69a_1200w.jpg",
+      "alt": null,
+      "description": "<p>For those organisations in the food chain, having a formal food safety management system registered against the requirements of ISO 22000, HACCP, GMP and not only ensures that you have identified and implemented controls against all legal requirements, it is a formal platform to develop improved processes to enhance food safety. This not only allows the organisation to be confident in the safety of the food produced, but also gives the customers an assurance that the food safety management systems employed are delivering safe food for them to pass onto their customer.</p>",
+      "urlSection": "food-safety"
+    },
+    {
+      "id": 16,
+      "title": "Social accountability 8000",
+      "image": "600288ea-2e13-4776-86d0-8b4774a2b867_1200w.jpg",
+      "alt": null,
+      "description": "<p>An International workplace-quality standard based on the concept of social accountability, its major objective is to ensure application of ethical practices in hiring and treatment of employees and in production of goods and services. Released in 1997 by the New York (USA) based non-profit body social accountability International (SAI), it relies on the codes-of-conduct affirmed by International Labour organization (ILO), the Universal Declaration Of Human Rights, and UN Convention On The Rights Of A Child. Founded on the principles of transparency, credibility, and verification, it is said to be the first global ethical standard and appropriate for any type of organization regardless of the country, industry, or size</p>",
+      "urlSection": "social-accountability"
+    },
+    {
+      "id": 17,
+      "title": "Information Security Management System",
+      "image": "f26ca5f5-ee4e-4d27-bad7-71a01189a365_1200w.jpg",
+      "alt": null,
+      "description": "<p>For organisations wishing to demonstrate that they have control over all information handled by them, developing a system to meet the requirements of ISO 27001 and then having it assessed by an independent 3rd party certification body demonstrates to both internal and external customers that all information is secure when handled by the organisation.</p>",
+      "urlSection": "information-security-management-system"
+    },
+    {
+      "id": 29,
+      "title": "ISO Certification by ACM Limited",
+      "image": "b07fb685-55df-4f6d-8fce-e45ad94311ab_1200w.jpg",
+      "alt": "ISO Certification by ACM Limited",
+      "description": "<p>ACM Limited is an accredited certification body that brings together many different assessment and certification skills which</p><p>enables it to deliver a professional accredited ISO certification service.</p>",
+      "urlSection": "ISO Certification by ACM Limited"
+    },
+    {
+      "id": 33,
+      "title": "ISO Certification by ACM Limited",
+      "image": "5aafae27-f5de-4dc2-bce4-da203f7b8317_1200w.jpg",
+      "alt": "ISO Certification by ACM Limited",
+      "description": "<p>Learn more about our accreditation body.</p>",
+      "urlSection": "ISO Certification by ACM Limited"
+    }
+  ],
+  "tab": [
+    "who-are-we",
+    "quality",
+    "environmental-energy",
+    "food-safety",
+    "social-accountability"
+  ],
+  "heroSection": {
+    "id": 8,
+    "title": "About Us",
+    "image": {
+      "300w": "54d731ec-0255-44eb-9736-7fae1ecdc027_300w.jpg",
+      "600w": "54d731ec-0255-44eb-9736-7fae1ecdc027_600w.jpg",
+      "1200w": "54d731ec-0255-44eb-9736-7fae1ecdc027_1200w.jpg"
+    },
+    "alt": null
+  }
+}
