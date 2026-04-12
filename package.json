@@ -16,7 +16,7 @@
     "@primevue/themes": "^4.5.0",
     "@vuepic/vue-datepicker": "^7.4.1",
     "@vueuse/core": "^14.1.0",
-    "axios": "^1.13.2",
+    "axios": "^1.15.0",
     "clsx": "^2.1.1",
     "lucide-vue-next": "^0.556.0",
     "nuxt": "^4.2.1",
